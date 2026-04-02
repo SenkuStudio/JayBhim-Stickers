@@ -6,7 +6,7 @@
  * LICENSE file in the root directory of this source tree.
  */
 
-package com.skstudio.WAstickersAppFestival;
+package com.skstudio.WAstickersAppFestivals;
 
 import android.content.Intent;
 import android.graphics.Rect;
@@ -100,7 +100,7 @@ public class StickerPackInfoActivity extends BaseActivity {
         AdRequest adRequest = new AdRequest.Builder().build();
 
         InterstitialAd.load(this,
-                "ca-app-pub-3940256099942544/1033173712", // ✅ USE TEST ID
+                "ca-app-pub-6979979912689100/7581817635", // ✅ USE TEST ID
                 adRequest,
                 new InterstitialAdLoadCallback() {
                     @Override

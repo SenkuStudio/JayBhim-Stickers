@@ -1,4 +1,4 @@
-package com.skstudio.WAstickersAppFestival;
+package com.skstudio.WAstickersAppFestivals;
 
 import androidx.appcompat.app.AppCompatActivity;
 

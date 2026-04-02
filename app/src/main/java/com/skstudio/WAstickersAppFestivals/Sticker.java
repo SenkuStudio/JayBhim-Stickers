@@ -6,7 +6,7 @@
  * LICENSE file in the root directory of this source tree.
  */
 
-package com.skstudio.WAstickersAppFestival;
+package com.skstudio.WAstickersAppFestivals;
 
 import android.os.Parcel;
 import android.os.Parcelable;

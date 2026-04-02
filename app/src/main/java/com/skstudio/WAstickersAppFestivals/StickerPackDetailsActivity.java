@@ -6,7 +6,7 @@
  * LICENSE file in the root directory of this source tree.
  */
 
-package com.skstudio.WAstickersAppFestival;
+package com.skstudio.WAstickersAppFestivals;
 
 import android.content.Context;
 import android.content.Intent;
@@ -190,7 +190,7 @@ public class StickerPackDetailsActivity extends AddStickerPackActivity {
         AdRequest adRequest = new AdRequest.Builder().build();
 
         RewardedAd.load(this,
-                "ca-app-pub-3940256099942544/5224354917",
+                "ca-app-pub-6979979912689100/3642572626",
                 adRequest,
                 new RewardedAdLoadCallback() {
                     @Override
