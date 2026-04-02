@@ -16,7 +16,7 @@
         android:layout_centerHorizontal="true"
         android:layout_alignParentBottom="true"
         ads:adSize="BANNER"
-        ads:adUnitId="ca-app-pub-6979979912689100/6639542107"
+        ads:adUnitId="ca-app-pub-6979979912689100/8423193803"
         tools:ignore="MissingConstraints">
     </com.google.android.gms.ads.AdView>
     <androidx.constraintlayout.widget.ConstraintLayout
@@ -97,7 +97,7 @@
         android:layout_height="0dp"
         android:layout_weight="1">
 
-        <com.skstudio.WAstickersAppFestivals.BottomFadingRecyclerView
+        <com.skstudio.wastickersappthree.BottomFadingRecyclerView
             android:id="@+id/sticker_list"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
@@ -197,7 +197,7 @@
                 android:layout_centerHorizontal="true"
                 android:layout_alignParentBottom="true"
                 ads:adSize="BANNER"
-                ads:adUnitId="ca-app-pub-6979979912689100/5326460433"
+                ads:adUnitId="ca-app-pub-6979979912689100/1961727234"
                 tools:ignore="MissingConstraints">
             </com.google.android.gms.ads.AdView>
         </LinearLayout>

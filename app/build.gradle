@@ -1,15 +1,15 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace "com.skstudio.WAstickersAppFestivals"  // Add this to define the namespace
+    namespace "com.skstudio.wastickersappthree"  // Add this to define the namespace
     compileSdkVersion 36
 
     defaultConfig {
-        applicationId "com.skstudio.WAstickersAppFestivals" // Replace this with your desired namespace
+        applicationId "com.skstudio.wastickersappthree" // Replace this with your desired namespace
         minSdkVersion 23
         targetSdkVersion 35  // If you want to target API 35
-        versionCode 2
-        versionName "2.1.7"
+        versionCode 3
+        versionName "3.1.7"
         multiDexEnabled true
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 

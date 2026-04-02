@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    package="com.skstudio.WAstickersAppFestivals">
+    package="com.skstudio.wastickersappthree">
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
@@ -17,7 +17,7 @@
     </queries>
 
     <application
-        android:name="com.skstudio.WAstickersAppFestivals.StickerApplication"
+        android:name="com.skstudio.wastickersappthree.StickerApplication"
         android:allowBackup="false"
         android:fullBackupContent="false"
         android:icon="@drawable/appicon"
@@ -26,7 +26,7 @@
         android:theme="@style/AppTheme"
         tools:ignore="GoogleAppIndexingWarning">
         <activity
-            android:name="com.skstudio.WAstickersAppFestivals.SplashActivity"
+            android:name="com.skstudio.wastickersappthree.SplashActivity"
             android:exported="true">
             <meta-data
                 android:name="android.app.lib_name"
@@ -41,34 +41,34 @@
 
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
-            android:value="ca-app-pub-6979979912689100~3377615211"/>
+            android:value="ca-app-pub-6979979912689100~6682736725"/>
 
         <activity
-            android:name="com.skstudio.WAstickersAppFestivals.EntryActivity"
+            android:name="com.skstudio.wastickersappthree.EntryActivity"
             android:exported="true">
 
         </activity>
-        <activity android:name="com.skstudio.WAstickersAppFestivals.StickerPackListActivity" />
+        <activity android:name="com.skstudio.wastickersappthree.StickerPackListActivity" />
         <activity
-            android:name="com.skstudio.WAstickersAppFestivals.StickerPackDetailsActivity"
-            android:parentActivityName="com.skstudio.WAstickersAppFestivals.StickerPackListActivity"
+            android:name="com.skstudio.wastickersappthree.StickerPackDetailsActivity"
+            android:parentActivityName="com.skstudio.wastickersappthree.StickerPackListActivity"
             tools:ignore="UnusedAttribute">
             <meta-data
                 android:name="android.support.PARENT_ACTIVITY"
-                android:value="com.skstudio.WAstickersAppFestivals.StickerPackListActivity" />
+                android:value="com.skstudio.wastickersappthree.StickerPackListActivity" />
         </activity>
         <activity
-            android:name="com.skstudio.WAstickersAppFestivals.StickerPackInfoActivity"
+            android:name="com.skstudio.wastickersappthree.StickerPackInfoActivity"
             android:label="@string/title_activity_sticker_pack_info"
-            android:parentActivityName="com.skstudio.WAstickersAppFestivals.StickerPackDetailsActivity"
+            android:parentActivityName="com.skstudio.wastickersappthree.StickerPackDetailsActivity"
             tools:ignore="UnusedAttribute">
             <meta-data
                 android:name="android.support.PARENT_ACTIVITY"
-                android:value="com.skstudio.WAstickersAppFestivals.StickerPackDetailsActivity" />
+                android:value="com.skstudio.wastickersappthree.StickerPackDetailsActivity" />
         </activity>
 
         <provider
-            android:name="com.skstudio.WAstickersAppFestivals.StickerContentProvider"
+            android:name="com.skstudio.wastickersappthree.StickerContentProvider"
             android:authorities="${contentProviderAuthority}"
             android:enabled="true"
             android:exported="true"
